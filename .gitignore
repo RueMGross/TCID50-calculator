@@ -1,0 +1,18 @@
+# Real experimental data — kept out of the public repo
+ZIKV_TCID50_calculated.xlsx
+ZIKV_TCID50_results.csv
+*_TCID50.csv
+
+# Scratch / verification artifacts
+_verify.xlsx
+_probe.xlsx
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Excel lock files
+~$*.xlsx

@@ -1,0 +1,3 @@
+openpyxl>=3.1     # build the Excel template; read .xlsx data workbooks
+xlrd>=2.0         # read legacy .xls data workbooks
+formulas>=1.3     # optional: only needed to run verify_template.py
